@@ -60,3 +60,7 @@ python3 scripts/check_packet.py PROBLEM_SOLVING_PACKET.md
 王润圆（昆明医科大学硕士）× 灵台一心
 
 这套方法来自真实科研解题与 Agent 协作复盘，并被去除具体平台、账号和私有项目信息后整理为通用 Skill。
+
+## License
+
+Original content that the author has rights to license is available under **MIT + NO CLAUDE (MITNC-1.0)** ([LICENSE](LICENSE), `LicenseRef-MITNC-1.0`). This is a source-available license, not OSI-approved open source. Third-party materials, separately licensed components, and rights already granted under earlier versions retain their existing terms.
